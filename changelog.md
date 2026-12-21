@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.0.1
+
+Updates & npm audit fix
+
 ## 3.0.0
 
 Upgrade to Critical 9, sync once after generation, safer SSH handling and input validation.
