@@ -1,6 +1,6 @@
 {
   "name": "criticalcss-action",
-  "version": "3.0.0",
+  "version": "3.0.1",
   "description": "",
   "keywords": [],
   "license": "ISC",
@@ -17,18 +17,18 @@
   },
   "dependencies": {
     "@actions/core": "^3.0.1",
-    "critical": "^9.0.0",
-    "playwright": "^1.64.1",
+    "critical": "^9.1.0",
+    "playwright": "^1.66.0",
     "rsyncwrapper": "^3.1.0"
   },
   "devDependencies": {
-    "@types/node": "^26.6.5",
-    "oxfmt": "^0.74.0",
-    "oxlint": "^1.89.0",
-    "oxlint-tsgolint": "^7.0.2004",
-    "tsdown": "^0.23.1",
+    "@types/node": "^26.6.12",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
+    "oxlint-tsgolint": "^7.0.2009",
+    "tsdown": "^0.23.10",
     "typescript": "^7.0.2",
-    "vitest": "^5.0.5"
+    "vitest": "^5.1.2"
   },
   "pnpm": {
     "overrides": {
