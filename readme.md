@@ -120,7 +120,7 @@ None for now
   uses: actions/checkout@v7
   with:
     repository: Appmanschap/Critical-CSS
-    ref: v3.0.0
+    ref: v3.0.2
     path: .github/actions/critical-css
 - name: Generate Critical CSS
   uses: ./.github/actions/critical-css
