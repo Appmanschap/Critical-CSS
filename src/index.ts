@@ -8,12 +8,12 @@ import { getInput } from './config.js';
 
 const rsync = (options: RsyncOptions): Promise<string> =>
   new Promise((resolve, reject) => {
-    nodeRsync(options, (error: Error | null, stdout: string, stderr: string, cmd: string) => {
+    nodeRsync(options, (error, stdout, stderr, cmd) => {
       if (error) {
-        core.error(`${stdout}\n${stderr}\n${cmd}`);
+        core.error(`${stdout ?? ''}\n${stderr ?? ''}\n${cmd}`);
         reject(error);
       } else {
-        resolve(stdout);
+        resolve(stdout ?? '');
       }
     });
   });
