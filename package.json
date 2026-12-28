@@ -29,18 +29,5 @@
     "tsdown": "^0.23.10",
     "typescript": "^7.0.2",
     "vitest": "^5.1.2"
-  },
-  "pnpm": {
-    "overrides": {
-      "nth-check@<2.0.1": ">=2.0.1"
-    },
-    "supportedArchitectures": {
-      "os": [
-        "linux"
-      ],
-      "cpu": [
-        "x64"
-      ]
-    }
   }
 }
