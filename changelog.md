@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.0.2
+
+- `action.yml` points to the image of this release; 3.0.1 still referenced the `v3.0.0` image, so its updates
+  weren't used
+- Update npm dependencies
+
 ## 3.0.1
 
 Updates & npm audit fix
